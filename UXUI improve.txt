@@ -1,0 +1,49 @@
+Revise the UX/UI of the Expense Approver web app using the following design system:
+Color palette — Mint Breeze (pastel teal)
+
+Page background: #F0FFF8
+Sidebar background: #C8F5E4
+Sidebar border: #96E8CC
+Panel/card background: #FFFFFF
+Panel border: #C8F5E4
+Input background: #F0FFF8
+Input border: #96E8CC, focus border: #28B38A, focus ring: #28B38A22
+Primary accent (button, active nav, focus): #28B38A
+Button hover: #12826A
+Active nav indicator bar: #28B38A
+Total field background: #C8F5E4
+Badge: background #C8F5E4, text #12826A
+
+Typography
+
+Font: DM Sans (import from Google Fonts)
+Monospace for financial values: DM Mono
+Brand name: 13px, weight 600
+Page title: 20px, weight 600, letter-spacing -0.02em
+Section labels: 11px, weight 600, uppercase, letter-spacing 0.07em
+Form labels: 12px, weight 500
+Input/body text: 13px, weight 400
+
+Layout
+
+Sidebar width: 200px, fixed left
+Main content: padded 28px all sides
+Two-column grid: Invoice Preview panel left, Claim Details panel right, gap 20px
+Panels: border-radius 12px, padding 18px, 0.5px border
+
+Components
+
+Sidebar nav items: show icon + label, active state has a 3px left accent bar
+Upload zone: dashed border 1.5px, centered icon + text + hint, hover changes border to accent color
+Form fields: group Invoice No. + Vendor side-by-side, and Amount excl. VAT + VAT 7% side-by-side
+Required fields: red asterisk *, optional fields: muted (optional) label inline
+Total incl. VAT: read-only summary row (not an editable input), monospace value right-aligned
+Divider line between date field and amount fields
+Submit button: full width, accent background, white text, weight 600
+All inputs: height 34px, border-radius 8px, smooth focus transition with ring shadow
+
+Spacing tokens
+
+Component gaps: 8px, 12px, 16px
+Section gaps: 20px, 28px
+Border width: 0.5px for all borders except upload zone dashes (1.5px) and active nav bar (3px)

@@ -1,0 +1,31 @@
+{
+  "_comment": "Expense Approver — Business Rules Configuration. All monetary values in THB. Days are calendar days.",
+
+  "global": {
+    "fuzzy_match_threshold": 80,
+    "amount_tolerance_thb": 0.01,
+    "amount_limit_thb": 50000,
+    "receipt_age_limit_days": 365,
+    "confidence_threshold": 0.80,
+    "supported_expense_types": ["travel", "meal", "accommodation", "office_supplies", "other"]
+  },
+
+  "type_rules": {
+    "meal": {
+      "_comment": "Placeholder — not enforced in sandbox phase. amount_limit_thb will override global when activated.",
+      "amount_limit_thb": 500
+    },
+    "travel": {
+      "_comment": "Placeholder — not enforced in sandbox phase."
+    },
+    "accommodation": {
+      "_comment": "Placeholder — not enforced in sandbox phase."
+    },
+    "office_supplies": {
+      "_comment": "Placeholder — not enforced in sandbox phase."
+    },
+    "other": {
+      "_comment": "Placeholder — not enforced in sandbox phase."
+    }
+  }
+}
