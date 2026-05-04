@@ -21,6 +21,13 @@ build/
 agents/
 SESSION_HANDOFF.md
 
+# Internal docs
+CLAUDE.md
+REQUIREMENTS.md
+SPEC.md
+UXUI improve.txt
+tests/
+
 # IDE
 .vscode/
 .idea/
